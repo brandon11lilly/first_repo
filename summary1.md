@@ -3,7 +3,7 @@
 
 Beau made this - chat summarized what I did into this file. If something doesn't make sense, open up the AI chat on the right side of the editor (VScode or Cursor) and ask the LLM what it is. 
 - Not really important to understand all of this, what's important is forward momentum and building cool shit. Use AI to understand things. 
-- Look at the other markdown file (summary2.md) for ideas / stuff to do - including pulling and building features on my AI project - the repo will be linked in that file. 
+- Look at the other markdown file (summary2.md, and probably figma.md if summary2 is stupid) for ideas / stuff to do - including pulling and building features on my AI project - the repo will be linked in that file. 
 
 
 # WSL Learning Environment Setup Summary
