@@ -1,7 +1,7 @@
 *Right click the file on the left and click Open Preview to view easier*
 
 Beau: "the ideas below look more intruiging. Figma itself is very interesting, definitely check it out. It's the state of the art for designing anything, and I think all professional creatives use it" 
-- PS: some of the shit it says is niche and doesn't make that much sense to me / a non professional. Don't get caught up on details, move fast and generate ideas / motivation. Figma could be a gold mine. 
+- PS: some of the shit it says is niche and doesn't make that much sense to me / a non professional. Don't get caught up on d1etails, move fast and generate ideas / motivation. Figma could be a gold mine. 
 
 
 
